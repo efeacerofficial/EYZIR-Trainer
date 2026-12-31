@@ -1,41 +1,41 @@
-<img src="">
-
 <div align="center">
 
-# 🎮 EYZIR-Trainer
-**GTA San Andreas için Resmi ASI Mod Menüsü & Trainer**
+<img width="4096" height="2196" alt="eyzir-trainer" src="https://github.com/user-attachments/assets/414f65bb-8660-437a-bb99-dee62bb49db7" />
 
-![Version](https://img.shields.io/badge/Sürüm-v1.0.0_Early_Access-blue?style=for-the-badge)
-![Game](https://img.shields.io/badge/Oyun-GTA_San_Andreas-orange?style=for-the-badge)
+# 🎮 EYZIR-Trainer
+**Official ASI Mod Menu & Trainer for GTA San Andreas**
+
+![Version](https://img.shields.io/badge/Version-v1.0.0_Early_Access-blue?style=for-the-badge)
+![Game](https://img.shields.io/badge/Game-GTA_San_Andreas-orange?style=for-the-badge)
 ![Studio](https://img.shields.io/badge/E_Y_Z_I_R-Interactive-black?style=for-the-badge)
 
 </div>
 
 ---
 
-## 📦 Paket İçeriği
+## 📦 Package Contents
 
-| Dosya / Klasör | Açıklama |
+| File / Folder | Description |
 | :--- | :--- |
-| **`EyzirModMenu.SA.asi`** | Ana mod menüsü ve trainer dosyası |
-| **`dinput8.dll`** | `.asi` eklentilerinin oyunda çalışmasını sağlayan ASI Loader |
-| **`Resources/`** | Mod menüsü için gerekli görsel ve kaynak dosyaları |
-| **`Backup/`** | Yedek dosyalar |
+| **`EyzirModMenu.SA.asi`** | Main mod menu and trainer file |
+| **`dinput8.dll`** | ASI Loader required to run `.asi` plugins in-game |
+| **`Resources/`** | Visual and resource files required for the mod menu |
+| **`Backup/`** | Backup files |
 
 ---
 
-## 🛠️ Kurulum
+## 🛠️ Installation
 
-1. Depodaki **`EyzirModMenu.SA.asi`**, **`dinput8.dll`** dosyalarını ve **`Resources`** klasörünü indirin.
-2. İndirdiğiniz tüm dosya ve klasörleri doğrudan **GTA San Andreas'ın kurulu olduğu ana klasöre** (`gta_sa.exe` dosyasının yanına) atın.
-3. Oyunu başlatın.
+1. Download **`EyzirModMenu.SA.asi`**, **`dinput8.dll`**, and the **`Resources`** folder from the repository.
+2. Copy all downloaded files and folders directly into your **main GTA San Andreas directory** (next to `gta_sa.exe`).
+3. Launch the game.
 
-> **⚠️ Not:** Bu sürüm (`v1.0.0 Early Access`) erken erişim aşamasındadır. Karşılaştığınız hataları **Issues** sekmesinden bildirebilirsiniz.
+> **⚠️ Note:** This version (`v1.0.0 Early Access`) is in early access. You can report any bugs you encounter via the **Issues** tab.
 
 ---
 
 <div align="center">
 
-**E Y Z I R Interactive İyi Oyunlar Diler :-)**
+**E Y Z I R Interactive Wishes You Happy Gaming :-)**
 
 </div>
